@@ -10,7 +10,7 @@ app.secret_key="telemedicine_secret"
 # ------------------ MySQL Configuration ------------------
 app.config["MYSQL_HOST"] = "localhost"
 app.config["MYSQL_USER"] = "root"
-app.config["MYSQL_PASSWORD"] = "Pranitha@2005"   # Your MySQL password
+app.config["MYSQL_PASSWORD"] = "########"   # Your MySQL password
 app.config["MYSQL_DB"] = "telemedicine"
 
 mysql = MySQL(app)

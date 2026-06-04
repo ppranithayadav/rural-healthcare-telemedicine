@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/dashboard">Telemedicine</a>
+        <div>
+            <a href="/dashboard" class="btn btn-light me-2">Dashboard</a>
+            <a href="/doctor" class="btn btn-light me-2">Doctor</a>
+            <a href="/logout" class="btn btn-danger">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-5">
+    {% if success %}
+    <div class="d-flex justify-content-center align-items-center" style="height: 70vh;">
+        <div class="alert alert-success text-center shadow"
+             style="font-size: 90px; padding: 30px; width: 60%;">
+            Appointment Booked Successfully!
+        </div>
+    </div>
+    {% endif %}
+
+
+    <div class="card shadow p-4">
+        <h3 class="mb-4">Book Appointment</h3>
+
+        <form method="POST" action="/appointment">
+
+            <div class="mb-3">
+                <label class="form-label">Patient Email</label>
+                <input type="email" name="patient_email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Doctor Name</label>
+                <input type="text" name="doctor_name" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Appointment Date</label>
+                <input type="date" name="appointment_date" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Symptoms</label>
+                <textarea name="symptoms" class="form-control" rows="3" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">
+                Confirm Appointment
+            </button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
